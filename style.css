@@ -1,0 +1,249 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #eaeaea;
+}
+
+/* Top bar */
+header {
+  background: #14b8a6;
+  padding: 15px;
+  text-align: center;
+  font-size: 26px;
+  color: black;
+  
+}
+.top-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+/* Home Layout */
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  padding: 60px;
+}
+
+/* Social Icons */
+.social {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.social a {
+  font-size: 22px;
+  color: #14b8a6;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  transform: scale(1.2);
+}
+
+/* Content */
+.home-content h1 {
+  font-size: 40px;
+  margin: 0;
+}
+
+.home-content h3 {
+  margin: 10px 0;
+}
+
+.home-content p {
+  color: rgb(149, 148, 148);
+}
+
+/* Button */
+button {
+    
+  background: #14b8a6;
+  border: none;
+  padding: 12px 20px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.contact-btn {
+  display: inline-block;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.contact-btn:hover {
+  background: #0f766e;
+}
+
+button:hover {
+  background: #0f766e;
+}
+
+/* Image */
+.home-img img {
+  width: 250px;
+  border-radius: 10px;
+}
+/* Section heading */
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  margin-top: 40px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: gray;
+  margin-bottom: 40px;
+}
+
+/* About Layout */
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  padding: 10px;
+}
+
+/* Content */
+.about-content {
+  max-width: 500px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Button */
+.cv-btn {
+  background: #14b8a6;
+  padding: 12px 20px;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+
+.cv-btn:hover {
+  background: #0f766e;
+}
+.skills-container {
+  width: 60%;
+  margin: auto;
+}
+
+/* Skill title */
+.skills-container h3 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* Each skill */
+.skill {
+  margin: 20px 0;
+}
+
+.skill p {
+  margin-bottom: 5px;
+}
+
+.qualification{
+    padding-top: 4%;
+}
+.qualification-container{
+  align-items: center;
+  justify-content: center;
+  padding-left: 40%;
+  text-align: 0;
+}
+
+  
+/* Bar background */
+.bar {
+  width: 100%;
+  height: 10px;
+  background: #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Filled bar */
+.bar span {
+  display: block;
+  height: 100%;
+  background: #14b8a6;
+  border-radius: 10px;
+}
+.bar span {
+  width: 0;
+  animation: fill 2s forwards;
+}
+/* Contact */
+.contact{
+    padding-top: 4%;
+}
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 120px;
+  padding-top:1%;
+}
+
+.contact-info h4 {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.contact-info p {
+  margin: 5px 0 15px;
+  color: #555;
+}
+
+/* Image */
+.contact-img img {
+  width: 300px;
+}
+
+/* FOOTER */
+.footer {
+  background: #2ec4a6;
+  padding: 40px 60px;
+  margin-top: 40px;
+}
+
+/* Footer Layout */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Left */
+.footer-left h2 {
+  margin: 0;
+}
+
+.footer-left p {
+  margin-top: 10px;
+}
+
+/* Social Icons */
+.footer-social a {
+  margin: 0 10px;
+  font-size: 20px;
+  color: black;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  transform: scale(1.3);
+}
+
+/* Right */
+.footer-right p {
+  font-size: 14px;
+}
